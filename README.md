@@ -14,8 +14,8 @@
 直接下载或克隆本仓库，然后使用浏览器打开 `index.html`。
 
 ```bash
-git clone https://github.com/blackq166s-web/deepseek-v41-flash-guide.git
-cd deepseek-v41-flash-guide
+git clone https://github.com/blackq166s-web/deepseek-v41-flash-Hardware-Guide.git
+cd deepseek-v41-flash-Hardware-Guide
 ```
 
 也可在目录下运行 `python -m http.server 8000`，访问本地 8000 端口。不需要 npm 安装、构建或外部服务。
